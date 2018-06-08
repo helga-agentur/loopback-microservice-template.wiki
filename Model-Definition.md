@@ -44,7 +44,34 @@ These settings are available on the model
 ```Javascript
   const exampleModel = app.models.Example;
   // true
-  const { myPropertyConfigValue } = exampleModel.definition.settings.properties.myPropertyConfig;
+  const { myPropertyConfigValue } = exampleModel.definition.properties.myPropertyConfig;
+```
+
+### Adding configuration to a model's relation
+
+Similar to the model's property you can add configuration to a relation of a model.
+
+> **Note:** While the model definition provides an accessor for properties as well as relations, the later do usually seem to be empty (i guess it depends on the attached datasource). Therefore you might want to access their definition as described below.
+
+```Json
+{
+   "name": "Example",
+   "relations": {
+      "myRelation": {
+         "type": "belongsTo",
+         "model": "AnotherModel",
+         "myRelationConfig": {
+            "myRelationConfigValue": true
+         }
+      }
+   }
+}
+```
+These settings are available on the model
+```Javascript
+  const exampleModel = app.models.Example;
+  // true
+  const { myPropertyConfigValue } = exampleModel.definition.settings.relations.myRelationConfig;
 ```
 
 ## Readings
