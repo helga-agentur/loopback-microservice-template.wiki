@@ -73,6 +73,13 @@ These settings are available on the model
   // true
   const { myPropertyConfigValue } = exampleModel.definition.settings.relations.myRelationConfig;
 ```
+### Overriding the model configuration
+`model-config.json`
+```
+"Example": {
+  "dataSource": "memory",
+  "options": {
+    "myConfig"
 
 ## Readings
 
