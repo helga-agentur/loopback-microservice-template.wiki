@@ -1,3 +1,6 @@
+> **Edit (June 8th):**
+> Somehow this functionality seems to be supported by the `loopback-connector-remote`. I was not able to understand their code and don't see how it is working.
+
 Target of this document is to define a strategy on how to query other services within our microservice cluster.
 
   1. The client (residing in service A) needs to resolve the information on how to query the remote service B.
