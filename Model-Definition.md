@@ -73,9 +73,9 @@ These settings are available on the model
   // true
   const { myPropertyConfigValue } = exampleModel.definition.settings.relations.myRelationConfig;
 ```
-### Overriding the model configuration
+### Overriding the model configuration using the `model-config.json`
 
-One can override the settings given in the model definition in the environment specific `model-config.json`:
+One can override the settings given in the model definition in the environment specific `model-config.json`. This can be used to override settings of a model for different environments and datasources.
 
 ```Json
 {
@@ -92,6 +92,7 @@ One can override the settings given in the model definition in the environment s
 ```
 
 This will extend the basic settings of the model:
+
 ```Javascript
   const exampleModel = app.models.Example;
   /**
