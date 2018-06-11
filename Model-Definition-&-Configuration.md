@@ -70,8 +70,9 @@ Similar to the model's property you can add configuration to a relation of a mod
 These settings are available on the model
 ```Javascript
   const exampleModel = app.models.Example;
+  const relationSettings = exampleModel.definition.settings.relations;
   // true
-  const { myPropertyConfigValue } = exampleModel.definition.settings.relations.myRelationConfig;
+  const { myPropertyConfigValue } = relationSettings.myRelation.myRelationConfig;
 ```
 ### Overriding the model configuration using the `model-config.json`
 
