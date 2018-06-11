@@ -74,12 +74,34 @@ These settings are available on the model
   const { myPropertyConfigValue } = exampleModel.definition.settings.relations.myRelationConfig;
 ```
 ### Overriding the model configuration
-`model-config.json`
+
+One can override the settings given in the model definition in the environment specific `model-config.json`:
+
+```Json
+{
+  "Example": {
+    "dataSource": "memory",
+    "options": {
+      "myConfig": {
+        "myConfigValue": false,
+        "myAdditionalConfigValue": "yay"
+      }
+    }
+  }
+}
 ```
-"Example": {
-  "dataSource": "memory",
-  "options": {
-    "myConfig"
+
+This will extend the basic settings of the model:
+```Javascript
+  const exampleModel = app.models.Example;
+  /**
+   * {
+   *   myConfigValue: false,
+   *   myAdditionalConfigValue: "yay"
+   * }
+   */
+  const { myConfig } = exampleModel.definition.settings.myConfig;
+```
 
 ## Readings
 
