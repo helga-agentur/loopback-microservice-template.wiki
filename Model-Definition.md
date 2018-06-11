@@ -100,7 +100,7 @@ This will extend the basic settings of the model:
    *   myAdditionalConfigValue: "yay"
    * }
    */
-  const { myConfig } = exampleModel.definition.settings.myConfig;
+  const { myConfig } = exampleModel.definition.settings;
 ```
 
 ## Readings
