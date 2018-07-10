@@ -39,5 +39,5 @@ To hook in your mixin to a model, you can add it to the model's mixin section of
 }
 ```
 
-> **Note:** You don't have to specify options, you can just set the value to true.
+> **Note:** You don't have to specify options, you can just set the value of "MyMixin" to true.
 
