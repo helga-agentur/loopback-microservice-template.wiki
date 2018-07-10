@@ -26,7 +26,9 @@ To make the Mixins available to the models one has to either add the source dir 
 
 ## Configuration
 
-To hook in your mixin to a model, you can add it to the model's mixin section of the definition file (`your-model.json`:
+To hook in your mixin to a model, you can add it to the model's mixin section of the definition file (`your-model.json`.
+
+> **Loopback will convert the file name of your mixin to Pascal Case and use it as the identifier to reference it.**
 
 ```JSON
 {
