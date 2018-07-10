@@ -1,10 +1,14 @@
-Loopback Mixins are defined as a function:
+## Source Code
+
+Loopback Mixins are defined as a function within your mixins folder (`my-mixin.js`):
 
 ```Javascript
   module.exports = function(model, options){
     // do your magic
   }
 ```
+
+## Loading
 
 To make the Mixins available to the models one has to either add the source dir (or the files) to the `_meta` section of the `model-config.json`:
 
@@ -19,4 +23,21 @@ To make the Mixins available to the models one has to either add the source dir 
   }
 }
 ```
+
+## Configuration
+
+To hook in your mixin to a model, you can add it to the model's mixin section of the definition file (`your-model.json`:
+
+```JSON
+{
+    "name": "YourModel",
+    "mixins": {
+       "MyMixin": {
+         "optionValue": true
+       }
+    }
+}
+```
+
+> **Note:** You don't have to specify options, you can just set the value to true.
 
