@@ -1,4 +1,3 @@
-## Steps to setup a new service
 
   1. Create a new repository on Github (the `origin`) for your organisation. Github will automatically create a `master` branch when you clone the repos which will track `origin/master`.
   1. Clone the repository.
