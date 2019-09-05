@@ -3,8 +3,9 @@
     - Models
       - [Definition & Configuration](https://github.com/joinbox/loopback-microservice-template/wiki/Model-Definition-&-Configuration)
     - [Mixins](https://github.com/joinbox/loopback-microservice-template/wiki/Mixins)
+  - Remoting
+    - [AngularSDK](https://github.com/joinbox/loopback-microservice-template/wiki/AngularSDK)
   - [Microservice]()
     - [Setup](https://github.com/joinbox/loopback-microservice-template/wiki/Setup-A-New-Service)
     - Testing
       - Api Client
-    - Mixins
