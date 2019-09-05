@@ -55,7 +55,7 @@ The remote methods furthermore return an object containing a `$promise` property
 
 ### Invocation
 
-Ingoring cases having a callback, there are two remaining cases of remote method invocations on resources:
+Ingoring cases having a callback, there are three remaining cases of remote method invocations on resources:
 
 ```Javascript
 const invocationOnlyWithBody = await myService_MyModel.translateObject(body).$promise;
