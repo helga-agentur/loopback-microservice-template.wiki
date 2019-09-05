@@ -52,3 +52,13 @@ Basically a remote method attached to an angular resource accepts four parameter
   4. An error callback
 
 The remote methods furthermore return an object containing a `$promise` property which can be used to omit the the callbacks. Since we rely on `async/await`, we omit the cases including callbacks in this documentation.
+
+### Invocation
+
+Ingoring cases having a callback, there are two remaining cases of remote method invocations on resources:
+
+```Javascript
+const invocationOnlyWithBody = await myService_MyModel.translateObject(body).$promise;
+const invocationOnlyWithParams = await myService_MyModel.translateObject(params).$promise;
+const invocationWithBodyAndParams = await myService_MyModel.translateObject(params, body).$promise;
+```
