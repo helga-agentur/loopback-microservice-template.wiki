@@ -62,3 +62,7 @@ const invocationOnlyWithBody = await myService_MyModel.translateObject(body).$pr
 const invocationOnlyWithParams = await myService_MyModel.translateObject(params).$promise;
 const invocationWithBodyAndParams = await myService_MyModel.translateObject(params, body).$promise;
 ```
+
+### Instance Methods
+
+The previous sections describe the invocation of a static remote method. Instance methods work the same way except they need the id of the current instance. The id will be extracted from the instance and auto injected into the params by the SDK on invocation.
